@@ -44,5 +44,9 @@ On retiendra que \:
 Lors de l'execution du script des indications doivent apparaitre dans le terminal. Il y a notamment le nombre de noeuds et de batiment dans chaque fichier ainsi qu'un bref compte rendu des résultats (nombre de batiment modifiés, identiques, nouveaux et supprimés). Il y a aussi les nouveaux fichiers .osm \:
 - buzy_unModified.osm : tous les bâtiments qui ont été détectés comme identiques. Normalement c'est la grande majorité des batiments.
 - buzy_sup_1_a_13.osm : tous les bâtiments qu'il faudrait a priori supprimer. Attention quand même à ce que vous faites.
-- buzy_new_1_a_47.osm : tous les bâtiments nouveaux. Ils peuvent être ajoutés sur OSM.
-- buzy_mod_1_a_139.osm : tous les bâtiments modifiés. C'est la catégorie la plus difficile à mettre à jour
+- buzy_new_1_a_47.osm : tous les bâtiments nouveaux a priori. Ils peuvent être ajoutés sur OSM (avec contrôle quand même).
+- buzy_mod_1_a_139.osm : tous les bâtiments modifiés. C'est la catégorie la plus difficile à mettre à jour. Il faut regarder un par un chaque bâtiment et décider si la modification est suceptible d'apparaitre sur OSM. Il peut s'agir aussi de nouveaux batiments qui ont été arbitrairement classifiés comme modifiés alors qu'ils sont nouveaux.
+- buzy_log.txt : là il s'agit d'un fichier qui recense les résultats du calcul. Il contient notamment pour chaque bâtiment le status qui lui a été attribué (nouveau, identique, etc...).
+
+# Comment il marche ? #
+... to be continued ...
