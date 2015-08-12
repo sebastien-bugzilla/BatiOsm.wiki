@@ -13,19 +13,20 @@ Ce n'est pas un outil qui fait des miracles. Il permet juste de faire un tri sys
 Il y a deux fichiers à obtenir. Le premier contient les batiments existant (et les noeuds associés) d'une commune en l'état actuel d'OSM (ce qu'on cherche à mettre à jour). Le second contient les batiments existant (et les noeuds associés) d'une commune telle que le référence le cadastre. Ces deux fichiers sont au format xml et enregistré avec l'extensions osm.
 ### obtenir les bâtiments existants d'une commune ###
 Ce fichier peut être obtenu via une requête [overpass-turbo](http://overpass-turbo.eu/). Par exemple, pour obtenir tous les Bâtiments de la commune de Buzy il faut utiliser cette requête \:
-
-    `{{geocodeArea:Buzy}}->.searchArea;  `
-    `// gather results`
-    `(`
-      `// query part for: “building=yes”`
-      `node["building"="yes"](area.searchArea);`
-      `way["building"="yes"](area.searchArea);`
-      `relation["building"="yes"](area.searchArea);`
-    `);`
-    `// print results`
-    `out meta;`
-    `>;`
-    `out meta;`
+    `
+    {{geocodeArea:Buzy}}->.searchArea;  
+    // gather results
+    (
+      // query part for: “building=yes”
+      node["building"="yes"](area.searchArea);
+      way["building"="yes"](area.searchArea);
+      relation["building"="yes"](area.searchArea);
+    );
+    // print results
+    out meta;
+    >;
+    out meta;
+    `
 Le nom de la commune doit être placé dans la première ligne de la requête et doit être celui qu'on trouve dans OSM. Du coups cela vaut le coup de faire d'abord des recherches dans OSM pour être certain de l'orthographe (espaces, majuscules, traits d'union,etc...). 
 Le fichier s'obtient en allant dans l'onglet 'Données' en haut à droite de la page. Il suffit de le copier dans un éditeur de texte et de l'enregistrer. Dans la suite ce fichier sera appelé "Buzy_as_is.osm".
 
